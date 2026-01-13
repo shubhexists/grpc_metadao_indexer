@@ -1,0 +1,8 @@
+[grpc]
+endpoint = ""
+x_token = ""
+connect_timeout_seconds = 10
+request_timeout_seconds = 10
+max_message_size_bytes = 1073741824
+retry_attempts = 3
+retry_base_delay_ms = 1000
